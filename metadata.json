@@ -1,0 +1,6 @@
+{
+  "name": "CropRec",
+  "description": "High-FPS landscape gaming screen recorder with custom GPU region cropping and stealth hidden controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
